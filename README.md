@@ -1137,6 +1137,32 @@ isolated copy of the given IDE before it creates the tag; a failed smoke leaves
 no tag. Both modes require a clean worktree whose HEAD exactly matches the remote default
 branch. Tag mode refuses existing or version-mismatched tags.
 
+## Security reporting
+
+Use the repository's [security policy](https://github.com/cbusillo/jetbrains-inspection-api/security/policy) to report a vulnerability.
+
+Include the IDE name and version. Use a small synthetic project in place of
+private source code or inspection output.
+
+### Supported versions
+
+Only the latest Stable release on JetBrains Marketplace is supported. Fixes
+ship in a new release built from `main`.
+
+### Scope
+
+Relevant reports include:
+
+- the HTTP API or bundled MCP server being usable by anyone other than the
+  local IDE user;
+- requests that read files or inspection results outside the open project or
+  the requested scope;
+- the plugin changing project files or IDE state when asked only to inspect;
+  and
+- dependency or GitHub Actions supply-chain problems.
+
+Problems in the JetBrains IDE itself should go to JetBrains.
+
 ## License
 
 MIT License: see [LICENSE](LICENSE) file for details.
