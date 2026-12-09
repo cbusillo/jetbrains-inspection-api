@@ -48,7 +48,6 @@ after it ships. Whatever blocks that journey is the next piece of work.
 
 ## Retired
 
-- Every Code as the host this repository is built for
 - the private plugin-recommendation canary and guarded plugin installation
   built on it
 - weakening the rule for a truthful verdict to win Marketplace approval
